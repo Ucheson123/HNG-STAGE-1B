@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card | HNG Stage 1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    
+    <article data-testid="test-profile-card" class="profile-card">
+      
+      <figure class="profile-avatar-wrapper">
+        <img src="./img/uche-esegbue.png" alt="Uche Esegbue, Frontend Engineer" data-testid="test-user-avatar" class="profile-avatar">
+      </figure>
+
+      <div class="profile-details">
+        <header>
+          <h2 data-testid="test-user-name" class="profile-name">Uche Esegbue</h2>
+        </header>
+
+        <p data-testid="test-user-bio" class="profile-bio">
+          I am a Frontend Engineer transitioning into advanced web development with a focus on scalable architecture. I enjoy building in public and solving complex UI challenges.
+        </p>
+
+        <div class="time-wrapper">
+          <p>Epoch Time: <span data-testid="test-user-time" aria-live="polite"></span></p>
+        </div>
+
+        <nav data-testid="test-user-social-links" class="profile-socials">
+          <a href="https://github.com/Ucheson123" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a>
+          <a href="https://www.linkedin.com/in/uche-esegbue-a087a5376/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a>
+        </nav>
+
+        <div class="lists-container">
+          <section class="profile-list">
+            <h3>Hobbies</h3>
+            <ul data-testid="test-user-hobbies">
+              <li>Statistical Analysis</li>
+              <li>Core Fitness Training</li>
+              <li>Building meaningful projects</li>
+            </ul>
+          </section>
+
+          <section class="profile-list">
+            <h3>Dislikes</h3>
+            <ul data-testid="test-user-dislikes">
+              <li>Spaghetti Code</li>
+              <li>Passive Learning</li>
+            </ul>
+          </section>
+        </div>
+
+      </div>
+    </article>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
